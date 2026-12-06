@@ -1,5 +1,5 @@
 //CSC 134
-//M4HW1
+//M4LAB1
 //Robert Dover
 //12/6/26
 //Draw a block of stars
