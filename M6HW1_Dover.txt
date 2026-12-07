@@ -1,0 +1,108 @@
+M6HW1_Dover.txt
+Date 12/07/2026
+AI Assistance Log
+Robert Dover
+CSC 134 - M6HW1
+
+==================================================
+
+Prompt #1
+
+I have a CSC 134 text adventure assignment.
+Give me a simple game idea that would count as Gold tier.
+Keep it simple and beginner friendly.
+
+AI Response Summary:
+Suggested making an escape game with a few rooms, a key card,
+a locked door, and a winning ending.
+
+==================================================
+
+Prompt #2
+
+Make the game look like something a CSC 134 student
+would actually write.
+
+AI Response Summary:
+Suggested using:
+- cout
+- cin
+- if statements
+- functions
+- simple variables
+
+Suggested avoiding classes, vectors, and anything advanced.
+
+==================================================
+
+Prompt #3
+
+Help me come up with room ideas.
+
+AI Response Summary:
+Suggested:
+- Classroom
+- Computer Lab
+- Hallway
+- Exit Door
+
+Used those ideas as a starting point.
+
+==================================================
+
+Prompt #4
+
+How do I make it qualify for Gold tier?
+
+AI Response Summary:
+Suggested:
+- At least 3 rooms
+- Item pickup
+- A locked door
+- A win condition
+
+==================================================
+
+Prompt #5
+
+Show me a simple way to keep track of whether
+the player has a key.
+
+AI Response Summary:
+Suggested using:
+
+bool hasKey = false;
+
+Then changing it to true when the key is found.
+
+==================================================
+
+Prompt #6
+
+Help me organize my rooms using functions.
+
+AI Response Summary:
+Suggested creating one function per room and
+calling those functions based on player choices.
+
+==================================================
+
+Prompt #7
+
+Rewrite my game so it still works but looks
+like beginner code.
+
+AI Response Summary:
+Simplified some variable names and logic
+to make the code easier to understand.
+
+==================================================
+
+Notes
+
+I used AI mostly for brainstorming ideas,
+organizing the game structure, and checking
+my logic.
+
+All code was tested and modified before
+being submitted.
